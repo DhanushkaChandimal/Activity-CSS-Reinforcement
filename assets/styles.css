@@ -6,6 +6,10 @@
   border-radius: 20px;
 }
 
+.first-article h2 {
+  font-family: "Sofia", sans-serif;
+}
+
 .first-h2 {
   color: yellow;
   font-style: italic;
