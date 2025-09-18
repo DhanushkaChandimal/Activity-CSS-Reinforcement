@@ -7,10 +7,12 @@
 
 .first-h2 {
   color: yellow;
+  font-style: italic;
 }
 
 .second-h2 {
   color: red;
+  text-transform: uppercase;
 }
 
 .third-article {
